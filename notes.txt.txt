@@ -16,7 +16,3 @@ Maven is a build automation and project management tool used mainly for Java pro
 
 The POM.xml (Project Object Model) file defines a Maven project’s configuration. It contains project details, dependencies, plugins, build settings, and instructions that Maven uses to build and manage the project.
 
-5.Explain Maven Build Life Cycle.
- 
-The Maven Build Life Cycle is a sequence of phases that define how a project is built and managed. The main lifecycle includes phases such as compile, test, package, verify, install, and deploy, which are executed in order to build, test, and distribute the project.
-
