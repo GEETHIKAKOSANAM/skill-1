@@ -1,0 +1,3 @@
+4.What is the role of the POM.xml file? 
+
+The POM.xml (Project Object Model) file defines a Maven project’s configuration. It contains project details, dependencies, plugins, build settings, and instructions that Maven uses to build and manage the project.
