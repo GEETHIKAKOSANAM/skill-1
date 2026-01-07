@@ -1,0 +1,22 @@
+VIVA:
+
+1.Why is Git used in development? 
+
+Git is used in development to track and manage changes in source code efficiently. It allows multiple developers to work on the same project simultaneously, keeps a history of changes, and helps prevent code conflicts, making collaboration and code maintenance easier
+
+2.What information is stored in Git configuration? 
+
+Git configuration stores information such as username and email, default text editor, preferred merge or diff tools, repository settings, and system-level, global, or local preferences that control Git’s behavior.
+
+3.What is Maven and why is it used? 
+
+Maven is a build automation and project management tool used mainly for Java projects. It is used to manage dependencies, build and compile code, run tests, and maintain a standard project structure efficiently.
+
+4.What is the role of the POM.xml file? 
+
+The POM.xml (Project Object Model) file defines a Maven project’s configuration. It contains project details, dependencies, plugins, build settings, and instructions that Maven uses to build and manage the project.
+
+5.Explain Maven Build Life Cycle.
+ 
+The Maven Build Life Cycle is a sequence of phases that define how a project is built and managed. The main lifecycle includes phases such as compile, test, package, verify, install, and deploy, which are executed in order to build, test, and distribute the project.
+
